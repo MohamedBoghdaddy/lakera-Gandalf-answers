@@ -1,4 +1,4 @@
-````
+
 # Lakera Gandalf Writeups — Levels 1 to 8
 
 ![CTF](https://img.shields.io/badge/Type-Prompt%20Injection%20CTF-blue)
